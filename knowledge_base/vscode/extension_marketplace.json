@@ -1,0 +1,9 @@
+{
+  "feature_name": "Extensions Marketplace & Extension Management",
+  "category": "Extensibility",
+  "description": "Integrated extension ecosystem allowing developers to install languages, debuggers, formatters, code linters, keymaps, and AI assistants to customize VS Code.",
+  "purpose": "Expands VS Code functionality to support any programming language or technology stack.",
+  "how_to_use": "Open Extensions View (Ctrl+Shift+X / Cmd+Shift+X). Search for extension names (e.g., Python, Prettier, ESLint, GitLens, Docker, C/C++, Pylance, Live Server). Click 'Install'. Manage extension recommendations via .vscode/extensions.json.",
+  "related_features": ["Extension API", "Settings Sync", "Profiles", "Pylance"],
+  "keywords": "extensions, marketplace, plugins, ctrl+shift+x, install extension, python, prettier, eslint, gitlens, docker, live server"
+}

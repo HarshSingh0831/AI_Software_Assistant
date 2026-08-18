@@ -1,0 +1,9 @@
+{
+  "feature_name": "Timeline View & Local File History",
+  "category": "File Management",
+  "description": "Unified Timeline view in VS Code displaying local file save history, Git commits, and file modification snapshots. Allows developers to compare current files with past saved versions even if changes were not committed to Git.",
+  "purpose": "Prevents code loss and enables instant recovery of past file versions.",
+  "how_to_use": "Expand the 'Timeline' section at the bottom of the File Explorer sidebar. Click any timestamp snapshot to open a side-by-side Diff view comparing current code with the historical snapshot.",
+  "related_features": ["Git Integration", "Diff Editor", "File Explorer"],
+  "keywords": "timeline, local history, file history, diff, undo save, restore file, snapshots, explorer"
+}

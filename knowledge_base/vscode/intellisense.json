@@ -1,0 +1,65 @@
+{
+    "id": "vscode_005",
+
+    "feature_name": "IntelliSense",
+
+    "category": "Code Assistance",
+
+    "description": "IntelliSense is a smart code completion feature in VS Code that provides suggestions, function information, parameter hints, and documentation while writing code.",
+
+    "purpose": "It improves coding speed and reduces errors by helping developers write correct code faster.",
+
+    "shortcut": {
+        "windows": "Ctrl + Space",
+        "mac": "Control + Space",
+        "linux": "Ctrl + Space"
+    },
+
+    "how_to_use": [
+        "Open a code file in VS Code.",
+        "Start typing code.",
+        "VS Code automatically displays suggestions.",
+        "Press Ctrl + Space to manually trigger IntelliSense.",
+        "Select a suggestion and press Enter or Tab."
+    ],
+
+    "examples": [
+        "Suggest variable and function names while coding.",
+        "Show available methods for objects.",
+        "Display function parameters.",
+        "Show documentation without leaving the editor."
+    ],
+
+    "when_to_recommend": [
+        "User types complete function names manually.",
+        "User makes spelling mistakes in code.",
+        "User frequently checks documentation.",
+        "User wants faster code completion."
+    ],
+
+    "related_features": [
+        "Code Suggestions",
+        "Quick Fix",
+        "Auto Import",
+        "Parameter Hints",
+        "Extensions"
+    ],
+
+    "advanced_features": [
+        "AI Code Completion",
+        "Language Server Support",
+        "Custom Snippets",
+        "Auto Import Suggestions"
+    ],
+
+    "difficulty": "Beginner",
+
+    "keywords": [
+        "autocomplete",
+        "suggestion",
+        "code completion",
+        "intellisense",
+        "function help",
+        "parameter hint"
+    ]
+}

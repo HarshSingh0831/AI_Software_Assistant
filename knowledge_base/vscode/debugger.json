@@ -1,0 +1,64 @@
+{
+    "id": "vscode_003",
+
+    "feature_name": "Run and Debug",
+
+    "category": "Debugging",
+
+    "description": "Run and Debug in VS Code helps users find and fix problems in their code by allowing them to execute programs step by step and inspect program behavior.",
+
+    "purpose": "It helps developers understand code execution, identify errors, inspect variables, and solve bugs efficiently.",
+
+    "shortcut": {
+        "windows": "Ctrl + Shift + D",
+        "mac": "Command + Shift + D",
+        "linux": "Ctrl + Shift + D"
+    },
+
+    "how_to_use": [
+        "Open your code file in VS Code.",
+        "Click the Run and Debug icon from the Activity Bar.",
+        "Create a launch configuration if required.",
+        "Add breakpoints where you want execution to pause.",
+        "Start debugging and inspect variables step by step."
+    ],
+
+    "examples": [
+        "Debug a Python program line by line.",
+        "Check variable values during execution.",
+        "Find logical errors without using multiple print statements."
+    ],
+
+    "when_to_recommend": [
+        "User repeatedly uses print statements to check values.",
+        "User gets runtime errors.",
+        "User wants to understand how their program executes.",
+        "User needs to inspect variables."
+    ],
+
+    "related_features": [
+        "Breakpoints",
+        "Debug Console",
+        "Watch Variables",
+        "Call Stack"
+    ],
+
+    "advanced_features": [
+        "Conditional Breakpoints",
+        "Remote Debugging",
+        "Attach Debugger",
+        "Launch Configuration"
+    ],
+
+    "difficulty": "Intermediate",
+
+    "keywords": [
+        "debug",
+        "debugging",
+        "fix error",
+        "breakpoint",
+        "run code",
+        "inspect variable",
+        "runtime error"
+    ]
+}

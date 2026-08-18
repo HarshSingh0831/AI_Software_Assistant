@@ -1,0 +1,47 @@
+{
+    "id": "vscode_001",
+
+    "feature_name": "Multi Cursor Editing",
+
+    "category": "Editor",
+
+    "description": "Multi Cursor Editing allows users to place multiple cursors in the editor and edit several locations at the same time.",
+
+    "purpose": "It improves productivity by reducing repetitive editing tasks.",
+
+    "shortcut": {
+        "windows": "Alt + Click",
+        "mac": "Option + Click",
+        "linux": "Alt + Click"
+    },
+
+    "how_to_use": [
+        "Open any file in VS Code.",
+        "Hold the Alt key.",
+        "Click different positions where you want cursors.",
+        "Start typing and all cursor positions will update together."
+    ],
+
+    "example": "If a variable name appears in multiple locations, you can edit all occurrences together.",
+
+    "when_to_recommend": [
+        "User is editing repeated text.",
+        "User is making the same change multiple times.",
+        "User wants faster code editing."
+    ],
+
+    "related_features": [
+        "Column Selection",
+        "Find and Replace",
+        "Rename Symbol"
+    ],
+
+    "difficulty": "Beginner",
+
+    "keywords": [
+        "multiple cursor",
+        "multi editing",
+        "edit multiple lines",
+        "productivity"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+  "feature_name": "Customization, Color Themes, Icons & User Profiles",
+  "category": "Customization & UI",
+  "description": "Comprehensive UI customization suite including Color Themes (Dark+, One Dark Pro, Dracula, Tokyo Night), File Icon Themes (Material Icon Theme, vscode-icons), Font Ligatures (Fira Code, JetBrains Mono), Settings Sync across machines, and User Profiles (switch between Data Science, Web Dev, Python profiles).",
+  "purpose": "Customizes the visual workspace and development environment to fit developer preferences.",
+  "how_to_use": "Change Color Theme: Ctrl+K Ctrl+T (Cmd+K Cmd+T). Change Icon Theme: Ctrl+K Ctrl+I. Enable Font Ligatures in settings.json (`\"editor.fontLigatures\": true`). Manage Profiles via gear icon in bottom-left.",
+  "related_features": ["Settings Editor", "Profiles", "Settings Sync", "Font Ligatures"],
+  "keywords": "themes, color theme, icons, icon theme, font ligatures, profiles, settings sync, dark mode, customization, ctrl+k ctrl+t"
+}

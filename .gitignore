@@ -1,0 +1,26 @@
+# Python / Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Extension builds
+extension/node_modules/
+extension/out/
+extension/dist/
+*.vsix
+
+# Vector DB generated files (if large or binary)
+vector_db/*.index
+vector_db/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db

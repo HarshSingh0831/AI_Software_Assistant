@@ -1,0 +1,9 @@
+{
+  "feature_name": "Code Editing, Navigation & Refactoring Suite",
+  "category": "Code Editing",
+  "description": "Exhaustive editing capabilities including Symbol Rename (F2), Code Actions and Quick Fixes (Ctrl+. / Cmd+.), Line Transposition (Alt+Up/Down), Code Folding (Ctrl+Shift+[ / ]), Bracket Matching (Ctrl+Shift+\\), Breadcrumb Navigation, Symbol Outline, and User Snippets.",
+  "purpose": "Provides advanced code editing, structural navigation, and instant code refactoring across all supported programming languages.",
+  "how_to_use": "Highlight symbol and press F2 to rename all occurrences across the workspace. Press Ctrl+. on warning/error squiggles for Quick Fix suggestions. Use Alt+Up/Down to move lines. Create custom snippets via File > Preferences > Configure User Snippets.",
+  "related_features": ["IntelliSense", "Multi-Cursor", "Symbol Search", "Snippets"],
+  "keywords": "editing, refactoring, f2 rename, quick fix, ctrl+period, line move, folding, breadcrumbs, outline, snippets, bracket matching"
+}

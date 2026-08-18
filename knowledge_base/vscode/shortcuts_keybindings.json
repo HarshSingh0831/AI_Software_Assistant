@@ -1,0 +1,9 @@
+{
+  "feature_name": "Keyboard Shortcuts & Keybindings Reference",
+  "category": "Productivity & Navigation",
+  "description": "Comprehensive keybinding system in VS Code supporting Windows, macOS, and Linux shortcuts for fast editor navigation, editing, window management, and command execution.",
+  "purpose": "Maximizes developer speed and coding efficiency by eliminating mouse navigation.",
+  "how_to_use": "Essential Shortcuts: Command Palette (Ctrl+Shift+P / Cmd+Shift+P), Quick Open File (Ctrl+P / Cmd+P), Toggle Sidebar (Ctrl+B / Cmd+B), Toggle Terminal (Ctrl+` / Cmd+`), Multi-Cursor (Ctrl+D / Cmd+D), Format Document (Shift+Alt+F / Option+Shift+F), Rename Symbol (F2), Toggle Line Comment (Ctrl+/ / Cmd+/). Customize via File > Preferences > Keyboard Shortcuts (Ctrl+K Ctrl+S).",
+  "related_features": ["Command Palette", "Keybindings Editor", "Multi-Cursor", "Quick Open"],
+  "keywords": "shortcuts, keybindings, hotkeys, ctrl+p, ctrl+shift+p, ctrl+b, ctrl+d, f2, shift+alt+f, cmd+p, keyboard"
+}

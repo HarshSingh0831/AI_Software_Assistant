@@ -1,0 +1,9 @@
+{
+  "feature_name": "Emmet Abbreviation Expansion & Web Editing",
+  "category": "Web Editing",
+  "description": "Built-in Emmet engine in VS Code expanding short shorthand abbreviations into full HTML, JSX, TSX, and CSS code blocks (e.g. `ul>li*5` expands to an unordered list with 5 items).",
+  "purpose": "Accelerates HTML/CSS/JSX template editing by generating complex element trees instantly.",
+  "how_to_use": "Type an Emmet abbreviation (e.g., `div.card>h2+p`) in HTML or JSX and press Tab or Enter. Wrap selected code with Emmet abbreviation via Command Palette: 'Emmet: Wrap with Abbreviation'.",
+  "related_features": ["HTML Editing", "JSX / React", "CSS Auto-Complete", "IntelliSense"],
+  "keywords": "emmet, html expansion, jsx, css, abbreviations, tab expansion, wrap abbreviation, web development"
+}
