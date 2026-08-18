@@ -3,7 +3,7 @@
 **Tagline:** Local-First AI Programming Teacher and Coding Assistant for VS Code
 
 [![Release Status](https://img.shields.io/badge/status-Closed_Alpha-blue)](CHANGELOG.md)
-[![Version](https://img.shields.io/badge/version-1.10.0-green)](package.json)
+[![Version](https://img.shields.io/badge/version-1.11.0-green)](package.json)
 [![QA Score](https://img.shields.io/badge/QA_Score-84%2F100-brightgreen)](docs/evaluation/AETHER_FINAL_QA_STATUS.md)
 
 ---
@@ -14,6 +14,13 @@ Aether is an intelligent, permission-gated programming teacher inside Visual Stu
 
 ---
 
+## 📌 Release Timeline & Versioning
+
+- **1.10.0 (Completed Milestone)**: Added `SourceAccessPolicy`, unknown-aware structured complexity analysis, block teaching ranges, request-correlated Chat state, and bounded document/model LRU caches.
+- **1.11.0 (Current Release)**: Added window-level **Startup Preference** (`ask` / `alwaysStart` / `neverStart` prompt), centralized `AetherLifecycleManager` state machine (`OFF`, `STARTING`, `READY`, `STOPPING`, `ERROR`), compatible backend reuse, exact backend version validation, owned-process shutdown, and bounded health polling.
+
+---
+
 ## 💡 Why Aether?
 
 Standard AI coding assistants rely on continuous autocomplete or automated file modifications. Aether takes an interactive **teaching-first** approach:
@@ -21,19 +28,19 @@ Standard AI coding assistants rely on continuous autocomplete or automated file 
 1. **Permission-Based & Local-First**: Source code context is never parsed or sent anywhere without explicit user authorization (`SourceAccessPolicy`).
 2. **Deterministic & AST-Driven**: Computes time and space complexity bottlenecks using AST facts and grammars before invoking local AI models.
 3. **Line-by-Line & Block Teaching**: Breaks down code structures progressively (Line $\rightarrow$ Block $\rightarrow$ Program Summary).
-4. **Cancellable & Responsive**: Typing in the editor immediately cancels in-flight LLM requests to preserve editor responsiveness.
+4. **Window Lifecycle Orchestration**: Manages local FastAPI backend startup and shutdown on `127.0.0.1:8765` cleanly per VS Code window.
 
 ---
 
 ## 🚀 Core Features
 
+- **Window Lifecycle & Startup Coordinator**: Custom startup mode (`ask`, `alwaysStart`, `neverStart`) with explicit health/version handshakes.
 - **Aether Detection**: Real-time cursor-aware teaching pane explaining current line intent, surrounding block structure, and full-file summary.
 - **Aether Chat**: Request-correlated interactive chat dashboard routing to local Ollama (`qwen2.5-coder:3b`).
 - **Complexity Analyzer**: AST analysis of time & space complexity, detecting recursion, binary search, sorting, and loop nesting. Unknown external calls are safely flagged as `UNKNOWN`.
 - **Multi-Language Support**: AST and Tree-sitter parsing for Python, JavaScript, TypeScript, Java, C, and C++.
 - **Privacy & Consent Boundaries**: Granular permissions (`workspace_parsing`, `selected_code`, `diagnostics`) defaulting to `OFF`.
 - **Unified Webview Dashboard**: Single VS Code panel with tabbed Detection and Chat, minimizable without losing context state.
-- **Startup Lifecycle**: Window-level startup modes (`ask`, `alwaysStart`, `neverStart`) with explicit health/version handshakes.
 
 ---
 
@@ -84,7 +91,8 @@ def calculate_total(items):
 ```mermaid
 graph TD
     Developer([Developer Types in VS Code]) -->|250ms Debounce| Ext[VS Code Extension]
-    Ext -->|Check Permissions| Policy{SourceAccessPolicy}
+    Ext -->|Lifecycle Management| Manager[AetherLifecycleManager]
+    Manager -->|Check Permissions| Policy{SourceAccessPolicy}
     Policy -->|Permitted| Detection[Aether Detection Pipeline]
     Policy -->|Denied| Off[Keep Dormant]
     
@@ -94,7 +102,7 @@ graph TD
     Teacher --> Dashboard[Unified Webview Dashboard]
     
     Dashboard -->|Aether Chat Prompt| Chat[Aether Chat Engine]
-    Chat -->|Correlated Request| Backend[FastAPI Backend]
+    Chat -->|Correlated Request| Backend[FastAPI Backend 1.11.0]
     Backend -->|Local Inference| Ollama[Local Ollama Service]
     Ollama -->|Qwen 2.5 Coder 3B| Backend
     Backend --> Dashboard
@@ -152,7 +160,7 @@ python -m pytest services/api-backend/tests
 
 ## 📌 Current Status & Roadmap
 
-- **Current Version**: `1.10.0` (Closed Alpha)
+- **Current Version**: `1.11.0` (Closed Alpha)
 - **QA Score**: 84/100 ([docs/evaluation/AETHER_FINAL_QA_STATUS.md](docs/evaluation/AETHER_FINAL_QA_STATUS.md))
 - **Status**: **READY FOR CLOSED ALPHA** (Not production-ready)
 
