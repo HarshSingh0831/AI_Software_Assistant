@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": true,
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "typescript.tsdk": "node_modules\\typescript\\lib",
+  "debug.openDebug": "openOnDebugBreak",
+  "task.allowAutomaticTasks": "on",
+  "aether.backendUrl": "http://127.0.0.1:8765",
+  "aether.aiProvider": "ollama",
+  "aether.ollama.model": "qwen2.5-coder:3b",
+  "aether.monitoring.enabled": true,
+  "aether.suggestionFrequency": "proactive",
+  "aether.startupBehavior": "ask",
+  "python.REPL.enableREPLSmartSend": false
+}

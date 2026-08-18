@@ -1,0 +1,9 @@
+{
+  "feature_name": "Workspace Trust & Security Restrictions",
+  "category": "Security & Safety",
+  "description": "Workspace Trust feature in VS Code that prevents automatic execution of malicious scripts or extension code when opening untrusted project folders. Provides Restricted Mode where code execution, debugging, and task running are disabled.",
+  "purpose": "Protects developers from security vulnerabilities when opening unknown or untrusted open-source code repositories.",
+  "how_to_use": "When opening a new folder, choose 'Trust Folder' or 'Don't Trust'. Manage trusted paths via Command Palette: 'Workspaces: Manage Workspace Trust'.",
+  "related_features": ["Restricted Mode", "Settings", "Dev Containers"],
+  "keywords": "workspace trust, security, restricted mode, trusted folders, safety, malicious code protection"
+}

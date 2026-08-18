@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aether.local/schemas/context-0.1.0.json",
+  "title": "Aether Context Packet",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_type",
+    "language",
+    "file_type",
+    "editor_id",
+    "diagnostics",
+    "workspace_summary",
+    "command_usage_counts",
+    "privacy"
+  ],
+  "properties": {
+    "schema_version": { "const": "0.1.0" },
+    "request_type": {
+      "enum": [
+        "explain_error",
+        "improve_code",
+        "analyze_algorithm",
+        "recommend_feature",
+        "start_tutorial",
+        "general_question"
+      ]
+    },
+    "language": { "type": "string", "maxLength": 100 },
+    "file_type": { "type": "string", "maxLength": 30 },
+    "file_path": { "type": "string", "maxLength": 500 },
+    "editor_id": { "type": "string", "maxLength": 64 },
+    "selection": { "type": "string", "maxLength": 12012 },
+    "diagnostics": { "type": "array", "maxItems": 100 },
+    "workspace_summary": { "type": "object" },
+    "command_usage_counts": { "type": "object", "maxProperties": 100 },
+    "privacy": {
+      "type": "object",
+      "required": ["consent", "monitoring_enabled", "redaction_applied", "content_scope"],
+      "properties": {
+        "monitoring_enabled": { "type": "boolean" },
+        "redaction_applied": { "type": "boolean" },
+        "content_scope": { "type": "string" }
+      }
+    }
+  }
+}

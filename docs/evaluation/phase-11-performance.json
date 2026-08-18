@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "health": {
+    "median_ms": 3.6,
+    "p95_ms": 6.29,
+    "budget_ms": 500,
+    "passed": true
+  },
+  "dashboard": {
+    "median_ms": 11.75,
+    "p95_ms": 13.9,
+    "budget_ms": 500,
+    "passed": true
+  },
+  "rag_retrieval": {
+    "median_ms": 39.92,
+    "p95_ms": 45.91,
+    "budget_ms": 2000,
+    "passed": true
+  },
+  "passed": true
+}

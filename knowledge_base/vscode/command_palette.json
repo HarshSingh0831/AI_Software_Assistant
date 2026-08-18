@@ -1,0 +1,62 @@
+{
+    "id": "vscode_004",
+
+    "feature_name": "Command Palette",
+
+    "category": "Navigation",
+
+    "description": "The Command Palette provides quick access to all commands and features available in VS Code from a single searchable interface.",
+
+    "purpose": "It helps users quickly find and execute commands without navigating through menus.",
+
+    "shortcut": {
+        "windows": "Ctrl + Shift + P",
+        "mac": "Command + Shift + P",
+        "linux": "Ctrl + Shift + P"
+    },
+
+    "how_to_use": [
+        "Open VS Code.",
+        "Press Ctrl + Shift + P.",
+        "Type the command or feature name you want.",
+        "Select the command from the suggestions and press Enter."
+    ],
+
+    "examples": [
+        "Search 'Format Document' to automatically format code.",
+        "Search 'Change Theme' to switch VS Code themes.",
+        "Search 'Git Clone' to clone a repository."
+    ],
+
+    "when_to_recommend": [
+        "User searches through menus manually.",
+        "User does not know where a feature is located.",
+        "User repeatedly performs actions using mouse navigation.",
+        "User wants faster access to VS Code features."
+    ],
+
+    "related_features": [
+        "Keyboard Shortcuts",
+        "Settings",
+        "Extensions",
+        "Quick Open"
+    ],
+
+    "advanced_features": [
+        "Run hidden commands",
+        "Access extension commands",
+        "Configure editor settings",
+        "Execute developer tools"
+    ],
+
+    "difficulty": "Beginner",
+
+    "keywords": [
+        "command",
+        "search feature",
+        "find tool",
+        "quick command",
+        "shortcut",
+        "command palette"
+    ]
+}

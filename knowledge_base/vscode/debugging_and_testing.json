@@ -1,0 +1,9 @@
+{
+  "feature_name": "Integrated Debugging & Unit Testing Framework",
+  "category": "Debugging & Testing",
+  "description": "Full-featured debugger and test runner view in VS Code supporting breakpoints, conditional breakpoints, hit counts, logpoints, call stack inspection, watch expressions, variables evaluation, launch.json configurations, and native test discovery (pytest, jest, mocha, unittest).",
+  "purpose": "Enables interactive step-by-step code debugging and automated test suite execution without external tools.",
+  "how_to_use": "Click gutter to set Breakpoints (F9). Press F5 to start debugging. Use F10 (Step Over), F11 (Step Into), Shift+F11 (Step Out). Configure debug launch settings in .vscode/launch.json. Open Testing View (Ctrl+Alt+T) to run and visualize unit test coverage.",
+  "related_features": ["Launch Configurations", "Testing View", "Call Stack", "Watch Window", "Logpoints"],
+  "keywords": "debug, debugger, breakpoint, f5, launch.json, testing, pytest, jest, unittest, logpoints, watch window, step over"
+}

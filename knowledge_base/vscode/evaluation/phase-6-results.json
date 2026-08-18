@@ -1,0 +1,554 @@
+{
+  "schema_version": "0.1.0",
+  "questions": 50,
+  "relevant": 48,
+  "relevant_evidence_rate": 0.96,
+  "target": 0.8,
+  "passed": true,
+  "results": [
+    {
+      "question": "How do I use multiple cursors?",
+      "expected_topic": "editing",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5475,
+      "returned_topics": [
+        "editing",
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How can I format a document?",
+      "expected_topic": "editing",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5091,
+      "returned_topics": [
+        "editing"
+      ]
+    },
+    {
+      "question": "How do I rename a symbol?",
+      "expected_topic": "editing",
+      "reliable": true,
+      "relevant_evidence": false,
+      "confidence": 0.6682,
+      "returned_topics": [
+        "navigation"
+      ]
+    },
+    {
+      "question": "How do I use IntelliSense?",
+      "expected_topic": "editing",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5452,
+      "returned_topics": [
+        "editing",
+        "navigation",
+        "settings"
+      ]
+    },
+    {
+      "question": "How can I fold code?",
+      "expected_topic": "editing",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.7312,
+      "returned_topics": [
+        "editing",
+        "navigation"
+      ]
+    },
+    {
+      "question": "How do I go to a definition?",
+      "expected_topic": "navigation",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6339,
+      "returned_topics": [
+        "extension-api",
+        "navigation"
+      ]
+    },
+    {
+      "question": "How can I find all references?",
+      "expected_topic": "navigation",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.3845,
+      "returned_topics": [
+        "editing",
+        "extensions",
+        "navigation",
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How do I navigate back?",
+      "expected_topic": "navigation",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5513,
+      "returned_topics": [
+        "navigation",
+        "terminal"
+      ]
+    },
+    {
+      "question": "How can I search symbols?",
+      "expected_topic": "navigation",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4453,
+      "returned_topics": [
+        "editing",
+        "extensions",
+        "navigation"
+      ]
+    },
+    {
+      "question": "How do breadcrumbs work?",
+      "expected_topic": "navigation",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4949,
+      "returned_topics": [
+        "navigation"
+      ]
+    },
+    {
+      "question": "How do I add a breakpoint?",
+      "expected_topic": "debugging",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6212,
+      "returned_topics": [
+        "debugging"
+      ]
+    },
+    {
+      "question": "How can I inspect variables?",
+      "expected_topic": "debugging",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6209,
+      "returned_topics": [
+        "debugging",
+        "navigation"
+      ]
+    },
+    {
+      "question": "How do I start debugging?",
+      "expected_topic": "debugging",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5979,
+      "returned_topics": [
+        "debugging"
+      ]
+    },
+    {
+      "question": "What is a launch configuration?",
+      "expected_topic": "debugging",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.3667,
+      "returned_topics": [
+        "debugging",
+        "extensions",
+        "settings"
+      ]
+    },
+    {
+      "question": "How do I use the debug console?",
+      "expected_topic": "debugging",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.66,
+      "returned_topics": [
+        "debugging"
+      ]
+    },
+    {
+      "question": "How do I stage a change?",
+      "expected_topic": "git",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4342,
+      "returned_topics": [
+        "editing",
+        "git",
+        "release-notes"
+      ]
+    },
+    {
+      "question": "How can I view a diff?",
+      "expected_topic": "git",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4981,
+      "returned_topics": [
+        "debugging",
+        "editing",
+        "git"
+      ]
+    },
+    {
+      "question": "How do I commit in VS Code?",
+      "expected_topic": "git",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6784,
+      "returned_topics": [
+        "git"
+      ]
+    },
+    {
+      "question": "How are merge conflicts resolved?",
+      "expected_topic": "git",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5929,
+      "returned_topics": [
+        "debugging",
+        "git",
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How do I initialize a repository?",
+      "expected_topic": "git",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5525,
+      "returned_topics": [
+        "git",
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do I open the integrated terminal?",
+      "expected_topic": "terminal",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5803,
+      "returned_topics": [
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do I create another terminal?",
+      "expected_topic": "terminal",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6859,
+      "returned_topics": [
+        "terminal"
+      ]
+    },
+    {
+      "question": "How can I split a terminal?",
+      "expected_topic": "terminal",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5633,
+      "returned_topics": [
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do I select a terminal profile?",
+      "expected_topic": "terminal",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4887,
+      "returned_topics": [
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do terminal links work?",
+      "expected_topic": "terminal",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4841,
+      "returned_topics": [
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do I open Settings?",
+      "expected_topic": "settings",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5278,
+      "returned_topics": [
+        "settings"
+      ]
+    },
+    {
+      "question": "What are workspace settings?",
+      "expected_topic": "settings",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.648,
+      "returned_topics": [
+        "settings"
+      ]
+    },
+    {
+      "question": "How can I edit settings JSON?",
+      "expected_topic": "settings",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.7143,
+      "returned_topics": [
+        "settings"
+      ]
+    },
+    {
+      "question": "How do I change a setting scope?",
+      "expected_topic": "settings",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4524,
+      "returned_topics": [
+        "settings"
+      ]
+    },
+    {
+      "question": "How can I search settings?",
+      "expected_topic": "settings",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6632,
+      "returned_topics": [
+        "extensions",
+        "settings"
+      ]
+    },
+    {
+      "question": "How do I see keyboard shortcuts?",
+      "expected_topic": "shortcuts",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.709,
+      "returned_topics": [
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How can I customize a keybinding?",
+      "expected_topic": "shortcuts",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5598,
+      "returned_topics": [
+        "navigation",
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "What opens the command palette?",
+      "expected_topic": "shortcuts",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5288,
+      "returned_topics": [
+        "settings",
+        "shortcuts",
+        "terminal"
+      ]
+    },
+    {
+      "question": "How do I remove a keybinding?",
+      "expected_topic": "shortcuts",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5689,
+      "returned_topics": [
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How are key conflicts shown?",
+      "expected_topic": "shortcuts",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4942,
+      "returned_topics": [
+        "git",
+        "shortcuts"
+      ]
+    },
+    {
+      "question": "How do I install an extension?",
+      "expected_topic": "extensions",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6651,
+      "returned_topics": [
+        "extensions"
+      ]
+    },
+    {
+      "question": "How can I disable an extension?",
+      "expected_topic": "extensions",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.7461,
+      "returned_topics": [
+        "extensions"
+      ]
+    },
+    {
+      "question": "How do I find extension details?",
+      "expected_topic": "extensions",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5906,
+      "returned_topics": [
+        "extensions",
+        "settings"
+      ]
+    },
+    {
+      "question": "How can I update extensions?",
+      "expected_topic": "extensions",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.721,
+      "returned_topics": [
+        "extensions"
+      ]
+    },
+    {
+      "question": "What is an extension pack?",
+      "expected_topic": "extensions",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6059,
+      "returned_topics": [
+        "extension-api",
+        "extensions"
+      ]
+    },
+    {
+      "question": "How does an extension activate?",
+      "expected_topic": "extension-api",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5514,
+      "returned_topics": [
+        "extension-api",
+        "extensions"
+      ]
+    },
+    {
+      "question": "What is the VS Code extension API?",
+      "expected_topic": "extension-api",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.8381,
+      "returned_topics": [
+        "extension-api"
+      ]
+    },
+    {
+      "question": "How do extensions register commands?",
+      "expected_topic": "extension-api",
+      "reliable": true,
+      "relevant_evidence": false,
+      "confidence": 0.5282,
+      "returned_topics": [
+        "extensions"
+      ]
+    },
+    {
+      "question": "What is the extension context?",
+      "expected_topic": "extension-api",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.5102,
+      "returned_topics": [
+        "extension-api",
+        "extensions"
+      ]
+    },
+    {
+      "question": "How do extensions contribute features?",
+      "expected_topic": "extension-api",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.572,
+      "returned_topics": [
+        "extension-api",
+        "extensions"
+      ]
+    },
+    {
+      "question": "Where are recent VS Code changes documented?",
+      "expected_topic": "release-notes",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.6273,
+      "returned_topics": [
+        "extension-api",
+        "git",
+        "release-notes"
+      ]
+    },
+    {
+      "question": "What changed in VS Code 1.127?",
+      "expected_topic": "release-notes",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.7056,
+      "returned_topics": [
+        "debugging",
+        "extension-api",
+        "release-notes",
+        "settings"
+      ]
+    },
+    {
+      "question": "Where can I read release notes?",
+      "expected_topic": "release-notes",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.45,
+      "returned_topics": [
+        "editing",
+        "extension-api",
+        "release-notes"
+      ]
+    },
+    {
+      "question": "How are new editor features announced?",
+      "expected_topic": "release-notes",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.4504,
+      "returned_topics": [
+        "editing",
+        "extension-api",
+        "release-notes",
+        "settings"
+      ]
+    },
+    {
+      "question": "Where are version updates described?",
+      "expected_topic": "release-notes",
+      "reliable": true,
+      "relevant_evidence": true,
+      "confidence": 0.45,
+      "returned_topics": [
+        "extension-api",
+        "extensions",
+        "git",
+        "release-notes"
+      ]
+    }
+  ]
+}

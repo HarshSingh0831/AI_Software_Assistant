@@ -1,0 +1,9 @@
+{
+  "feature_name": "Settings Editor & User/Workspace Configuration",
+  "category": "Configuration & Customization",
+  "description": "Centralized settings system in VS Code supporting User Settings (global across all projects) and Workspace Settings (.vscode/settings.json per project). Controls editor fonts, themes, auto-save, formatters, linter parameters, and extension preferences.",
+  "purpose": "Allows deep customization of editor behavior, aesthetics, and development environment settings.",
+  "how_to_use": "Open Settings GUI using Ctrl+, (Cmd+, on Mac) or search 'Preferences: Open User Settings (JSON)' in Command Palette to edit raw settings.json. Key options include editor.formatOnSave (true/false), editor.fontSize, editor.tabSize, and workbench.colorTheme.",
+  "related_features": ["Color Themes", "Workspace Trust", "Profiles", "Settings Sync"],
+  "keywords": "settings, configuration, preferences, settings.json, formatonsave, font size, theme, user settings, workspace settings, ctrl+comma"
+}

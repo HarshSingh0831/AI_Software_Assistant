@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aether.local/schemas/project-1.0.json",
+  "title": "Aether project business context",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "domain_terms": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string" },
+          {
+            "type": "object",
+            "required": ["meaning"],
+            "additionalProperties": false,
+            "properties": {
+              "meaning": { "type": "string" },
+              "allowed_values": { "type": "array", "items": {} },
+              "validation": { "type": "string" }
+            }
+          }
+        ]
+      }
+    },
+    "architectural_constraints": { "type": "array", "items": { "type": "string" } },
+    "validation_rules": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["version"]
+}

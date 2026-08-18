@@ -1,0 +1,9 @@
+{
+  "feature_name": "Cross-Platform Support & Remote Development (WSL, SSH, Containers)",
+  "category": "Cross-Platform & Remote",
+  "description": "Native cross-platform execution on Windows, macOS, and Linux, extended by VS Code Remote Development extensions allowing developers to open any folder inside WSL (Windows Subsystem for Linux), a remote server via SSH, or Docker Dev Containers.",
+  "purpose": "Enables seamless development across OS platforms and remote servers without leaving the local VS Code window.",
+  "how_to_use": "Install 'Remote Development' extension pack. Click green remote indicator icon in bottom-left status bar (or Ctrl+Shift+P -> 'Remote-SSH: Connect to Host...' or 'WSL: Connect to WSL'). Develop directly inside remote Linux environment with full extension and debugger support.",
+  "related_features": ["WSL Integration", "Dev Containers", "Remote SSH", "GitHub Codespaces", "VS Code Web"],
+  "keywords": "cross platform, windows, macos, linux, wsl, remote ssh, dev containers, docker, codespaces, vscode web, remote development"
+}

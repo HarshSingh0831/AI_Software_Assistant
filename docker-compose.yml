@@ -1,0 +1,10 @@
+services:
+  api:
+    build:
+      context: ./services/api-backend
+    environment:
+      AETHER_ENV: development
+      AETHER_HOST: 0.0.0.0
+      AETHER_PORT: 8000
+    ports:
+      - '8000:8000'

@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "distance": "cosine_via_normalized_inner_product",
+  "chunk_count": 219,
+  "dimensions": 384,
+  "built_at": "2026-07-30T11:36:25.056217+00:00",
+  "corpus": "knowledge_base/vscode/processed/chunks.jsonl"
+}

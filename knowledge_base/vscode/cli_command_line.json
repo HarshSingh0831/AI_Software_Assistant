@@ -1,0 +1,9 @@
+{
+  "feature_name": "Command Line Interface (code CLI)",
+  "category": "CLI & Terminal",
+  "description": "The `code` command-line executable allowing developers to launch VS Code, open specific files at target line numbers (`code -g file:line`), compare files (`code --diff file1 file2`), install extensions (`code --install-extension id`), and pipe command outputs directly into new editor tabs.",
+  "purpose": "Enables seamless integration between system terminals, scripts, and Visual Studio Code.",
+  "how_to_use": "Launch current folder: `code .`. Open file at line 42: `code -g app.py:42`. Diff two files: `code -d fileA.py fileB.py`. Install extension via CLI: `code --install-extension ms-python.python`.",
+  "related_features": ["Integrated Terminal", "Diff View", "Extension Installation"],
+  "keywords": "code cli, command line, terminal command, code dot, code diff, install extension cli, pipe input"
+}

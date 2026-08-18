@@ -1,0 +1,9 @@
+{
+  "feature_name": "Tasks & Build Pipeline Automation",
+  "category": "Build & Tasks",
+  "description": "Task system in VS Code defined in .vscode/tasks.json allowing developers to run build scripts, compilers (g++, tsc, npm run build), linters, and background watchers directly inside the editor.",
+  "purpose": "Automates project compilation, linting, and testing pipelines without manual terminal commands.",
+  "how_to_use": "Run Build Task: Ctrl+Shift+B (Cmd+Shift+B). Configure Tasks via Command Palette: 'Tasks: Configure Task'. Define command, group (build/test), and problemMatcher to parse compiler errors into editor squiggles.",
+  "related_features": ["Integrated Terminal", "Problem Matchers", "Build Pipeline"],
+  "keywords": "tasks, tasks.json, build task, ctrl+shift+b, compiler, problem matcher, build pipeline, npm build, tsc, g++"
+}

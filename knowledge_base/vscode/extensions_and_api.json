@@ -1,0 +1,9 @@
+{
+  "feature_name": "VS Code Extension Architecture & Extension API",
+  "category": "Extension Development",
+  "description": "Comprehensive Extension Development Architecture supporting the VS Code Extension API (`vscode` namespace), Webview API, TreeView API, Language Server Protocol (LSP), Debug Adapter Protocol (DAP), Activation Events, and Manifest Contributions (`package.json`).",
+  "purpose": "Empowers developers to build custom extensions, sidebars, language servers, and AI co-pilots inside Visual Studio Code.",
+  "how_to_use": "Scaffold new extension using `npx --package yo --package generator-code -- yo code`. Define view containers, webviews, and commands in package.json. Implement handlers in extension.ts using `vscode.commands.registerCommand` and `vscode.window.registerWebviewViewProvider`.",
+  "related_features": ["Webview API", "Language Server Protocol", "Debug Adapter Protocol", "Extension Marketplace"],
+  "keywords": "extension api, extension development, vscode api, webview, lsp, dap, package.json, yo code, treeview, sidebar"
+}

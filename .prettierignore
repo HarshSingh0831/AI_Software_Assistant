@@ -1,0 +1,9 @@
+.venv
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules
+dist
+coverage
+pnpm-lock.yaml
+knowledge_base

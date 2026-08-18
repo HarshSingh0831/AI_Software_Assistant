@@ -1,0 +1,5 @@
+{
+  "aether.backendUrl": "http://127.0.0.1:8769",
+  "aether.monitoring.enabled": false,
+  "aether.startupBehavior": "alwaysStart"
+}

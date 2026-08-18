@@ -1,0 +1,51 @@
+{
+    "id" : "vscode_002",
+    "feature_name": "Integrated Terminal",
+    "category": "Terminal",
+    "description": "The Integrated Terminal in VS Code allows users to run command-line tools directly inside the editor without opening a separate terminal application.",
+
+    "purpose": "It helps developers execute commands, run programs, manage projects, and use tools without leaving VS Code.",
+    "shortcut": {
+        "windows": "Ctrl + `",
+        "mac": "Cmd + `",
+        "linux": "Ctrl + `"
+    },
+    "how_to_use": [
+        "Open Visual Studio Code.",
+        "Press Ctrl + ` or open Terminal from the top menu.",
+        "A terminal panel will appear at the bottom of the editor.",
+        "Type commands and execute them directly."
+    ],
+    "example": [ "Run a Python file using: python main.py",
+        "Install packages using: pip install package_name",
+        "Use Git commands like git status or git commit"],
+    "when_to_recommend": [
+        "User frequently switches between VS Code and external terminal.",
+        "User wants to run code quickly.",
+        "User is executing commands manually outside VS Code.",
+        "User needs to manage multiple command sessions."
+    ],
+    "related_features": [
+        "Command Palette",
+        "Tasks",
+        "Debug Console",
+        "Git Integration"
+    ],
+    "advanced_features": [
+        "Split Terminal",
+        "Multiple Terminal Sessions",
+        "Terminal Profiles",
+        "Shell Integration"
+    ],
+    "difficulty": "Beginner",
+     "keywords": [
+        "terminal",
+        "command line",
+        "run code",
+        "shell",
+        "powershell",
+        "command prompt",
+        "execute program"
+    ]
+
+}

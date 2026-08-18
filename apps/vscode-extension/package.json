@@ -1,0 +1,257 @@
+{
+  "name": "aether-vscode",
+  "displayName": "Aether",
+  "description": "A permission-based software learning copilot.",
+  "version": "1.11.0",
+  "publisher": "harsh-singh",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:aether.sidebar"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aether.start",
+        "title": "Aether: Start",
+        "icon": "$(play)"
+      },
+      {
+        "command": "aether.stop",
+        "title": "Aether: Stop",
+        "icon": "$(debug-stop)"
+      },
+      {
+        "command": "aether.restart",
+        "title": "Aether: Restart",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "aether.ask",
+        "title": "Aether: Open Chat",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "aether.openChat",
+        "title": "Aether: Open Dashboard in Chat Mode",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "aether.openDetection",
+        "title": "Aether: Open Dashboard in Detection Mode",
+        "icon": "$(eye)"
+      },
+      {
+        "command": "aether.explainCurrentError",
+        "title": "Aether: Explain Current Error",
+        "icon": "$(lightbulb)"
+      },
+      {
+        "command": "aether.recommendBetterApproach",
+        "title": "Aether: Recommend Better Approach",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "aether.learnFeature",
+        "title": "Aether: Learn This Feature",
+        "icon": "$(book)"
+      },
+      {
+        "command": "aether.manageConsent",
+        "title": "Aether: Privacy and Consent"
+      },
+      {
+        "command": "aether.openSettings",
+        "title": "Aether: Open Settings"
+      },
+      {
+        "command": "aether.previewContext",
+        "title": "Aether: Preview Collected Context",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "aether.checkBackendHealth",
+        "title": "Aether: Check Backend Health"
+      },
+      {
+        "command": "aether.openDashboard",
+        "title": "Aether: Open Learning Dashboard",
+        "icon": "$(graph)"
+      },
+      {
+        "command": "aether.discoverExtensions",
+        "title": "Aether: Discover VS Code Extensions",
+        "icon": "$(extensions)"
+      },
+      {
+        "command": "aether.reviewActiveFile",
+        "title": "Aether: Review Active File",
+        "icon": "$(inspect)"
+      },
+      {
+        "command": "aether.runRelevantTests",
+        "title": "Aether: Run Relevant Tests (Approval Required)",
+        "icon": "$(testing-run-icon)"
+      },
+      {
+        "command": "aether.retrieveOfficialDocumentation",
+        "title": "Aether: Retrieve Official Documentation",
+        "icon": "$(book)"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "aether",
+          "title": "Aether",
+          "icon": "media/aether.svg"
+        }
+      ]
+    },
+    "views": {
+      "aether": [
+        {
+          "type": "webview",
+          "id": "aether.sidebar",
+          "name": "Learning Copilot"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "aether.previewContext",
+          "when": "view == aether.sidebar",
+          "group": "navigation"
+        },
+        {
+          "command": "aether.checkBackendHealth",
+          "when": "view == aether.sidebar",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "aether.explainCurrentError",
+          "when": "editorTextFocus",
+          "group": "aether@1"
+        },
+        {
+          "command": "aether.recommendBetterApproach",
+          "when": "editorHasSelection",
+          "group": "aether@2"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Aether",
+      "properties": {
+        "aether.startupBehavior": {
+          "type": "string",
+          "enum": [
+            "ask",
+            "alwaysStart",
+            "neverStart"
+          ],
+          "enumItemLabels": [
+            "Ask",
+            "Always Start",
+            "Never Start"
+          ],
+          "default": "ask",
+          "markdownDescription": "Controls Aether startup for each VS Code window. **Ask** prompts once per window, **Always Start** starts automatically, and **Never Start** stays off until you run Aether: Start. This setting does not grant source-code consent."
+        },
+        "aether.backendUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8765",
+          "description": "Base URL for the Aether API."
+        },
+        "aether.aiProvider": {
+          "type": "string",
+          "enum": [
+            "disabled",
+            "ollama",
+            "openai-compatible"
+          ],
+          "default": "ollama",
+          "description": "AI provider. Cloud processing still requires separate consent."
+        },
+        "aether.ollama.model": {
+          "type": "string",
+          "default": "qwen2.5-coder:3b",
+          "description": "Local Ollama model used by Aether Chat."
+        },
+        "aether.privacyMode": {
+          "type": "string",
+          "enum": [
+            "local-only",
+            "ask-before-cloud"
+          ],
+          "default": "local-only",
+          "description": "Controls whether cloud processing can ever be requested."
+        },
+        "aether.suggestionFrequency": {
+          "type": "string",
+          "enum": [
+            "quiet",
+            "balanced",
+            "proactive"
+          ],
+          "default": "balanced",
+          "description": "Controls how often Aether may display learning suggestions."
+        },
+        "aether.skillLevel": {
+          "type": "string",
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced"
+          ],
+          "default": "beginner",
+          "description": "Controls the depth and style of Aether explanations."
+        },
+        "aether.monitoring.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Master switch for continuous permission-based analysis after editor activity."
+        },
+        "aether.context.maxCharacters": {
+          "type": "number",
+          "default": 50000,
+          "minimum": 500,
+          "maximum": 50000,
+          "description": "Maximum selected-code or code-window characters in a context packet."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "test:e2e": "powershell -ExecutionPolicy Bypass -File ../../scripts/test-vscode-e2e.ps1",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@aether/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.32.0",
+    "@types/node": "22.17.0",
+    "@types/vscode": "1.95.0",
+    "esbuild": "0.25.8",
+    "eslint": "9.32.0",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.38.0",
+    "vitest": "3.2.4"
+  }
+}

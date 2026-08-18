@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aether.local/schemas/health-0.1.0.json",
+  "title": "Aether Health Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "service", "version"],
+  "properties": {
+    "schema_version": { "const": "0.1.0" },
+    "status": { "const": "ok" },
+    "service": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 }
+  }
+}

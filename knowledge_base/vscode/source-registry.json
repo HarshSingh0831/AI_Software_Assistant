@@ -1,0 +1,76 @@
+{
+  "registry_version": "0.1.0",
+  "sources": [
+    {
+      "id": "vscode-basic-editing",
+      "title": "Basic editing",
+      "url": "https://code.visualstudio.com/docs/editing/codebasics",
+      "topic": "editing",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-navigation",
+      "title": "Code Navigation",
+      "url": "https://code.visualstudio.com/docs/editing/editingevolved",
+      "topic": "navigation",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-debugging",
+      "title": "Debug code with Visual Studio Code",
+      "url": "https://code.visualstudio.com/docs/debugtest/debugging",
+      "topic": "debugging",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-source-control",
+      "title": "Source Control in VS Code",
+      "url": "https://code.visualstudio.com/docs/sourcecontrol/overview",
+      "topic": "git",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-terminal",
+      "title": "Getting started with the terminal",
+      "url": "https://code.visualstudio.com/docs/terminal/getting-started",
+      "topic": "terminal",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-settings",
+      "title": "User and workspace settings",
+      "url": "https://code.visualstudio.com/docs/configure/settings",
+      "topic": "settings",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-keybindings",
+      "title": "Keyboard Shortcuts",
+      "url": "https://code.visualstudio.com/docs/configure/keybindings",
+      "topic": "shortcuts",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-extensions",
+      "title": "Extension Marketplace",
+      "url": "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace",
+      "topic": "extensions",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-extension-api",
+      "title": "VS Code Extension API",
+      "url": "https://code.visualstudio.com/api/",
+      "topic": "extension-api",
+      "product_version": "current-2026-07-30"
+    },
+    {
+      "id": "vscode-release-1-127",
+      "title": "Visual Studio Code 1.127",
+      "url": "https://code.visualstudio.com/updates/v1_127",
+      "topic": "release-notes",
+      "product_version": "1.127"
+    }
+  ]
+}
+

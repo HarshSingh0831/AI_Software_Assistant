@@ -1,0 +1,9 @@
+{
+  "feature_name": "Git Source Control & Version Control Integration",
+  "category": "Version Control",
+  "description": "Built-in Git version control provider in VS Code allowing developers to track changes, stage files, write commit messages, switch branches, push/pull repositories, and resolve merge conflicts visually.",
+  "purpose": "Streamlines Git workflows directly inside the editor without needing external terminal Git commands.",
+  "how_to_use": "Open Source Control view (Ctrl+Shift+G or Cmd+Shift+G). Click '+' to stage changes, type commit message, and click 'Commit'. Use branch picker in status bar to switch or create branches.",
+  "related_features": ["GitLens Extension", "Integrated Terminal", "Timeline View", "Diff Editor"],
+  "keywords": "git, source control, commit, push, pull, branch, merge conflict, stage, diff, version control, repository, ctrl+shift+g"
+}
