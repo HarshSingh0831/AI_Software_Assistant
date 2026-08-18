@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Software Assistant - Animated Tutorial</title>
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-card: rgba(30, 41, 59, 0.7);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --accent-blue: #38bdf8;
+            --accent-green: #4ade80;
+            --accent-purple: #a855f7;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .header-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .title-group h1 {
+            font-size: 1.4rem;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .title-group p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-top: 4px;
+        }
+
+        .complexity-badge {
+            background: rgba(74, 222, 128, 0.15);
+            border: 1px solid var(--accent-green);
+            color: var(--accent-green);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .graphic-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 320px;
+            position: relative;
+        }
+
+        canvas {
+            background: rgba(15, 23, 42, 0.6);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            width: 100%;
+            height: 240px;
+        }
+
+        .controls-bar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        button {
+            background: linear-gradient(135deg, var(--accent-blue), #2563eb);
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        button.secondary {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-color);
+        }
+
+        .progress-bar {
+            flex-grow: 1;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 25%;
+            background: var(--accent-blue);
+            transition: width 0.3s ease;
+        }
+
+        .code-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .code-block {
+            background: #090d16;
+            border-radius: 8px;
+            padding: 14px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 0.9rem;
+            color: #e2e8f0;
+            white-space: pre-wrap;
+            border-left: 4px solid var(--accent-blue);
+        }
+
+        .step-explanation {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 8px;
+            padding: 12px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-card">
+        <div class="title-group">
+            <h1 id="tutorial-title">Optimizing Two Sum: O(N²) to O(N)</h1>
+            <p id="tutorial-subtitle">Interactive Animated Tutorial • Skill Level: Intermediate</p>
+        </div>
+        <div class="complexity-badge" id="complexity-badge">O(N²) ➔ O(N) Optimized</div>
+    </div>
+
+    <div class="grid-container">
+        <!-- High-Graphic Animation Canvas -->
+        <div class="graphic-panel">
+            <canvas id="animationCanvas" width="500" height="240"></canvas>
+            
+            <div class="controls-bar">
+                <button class="secondary" onclick="prevStep()">⏮ Prev</button>
+                <button id="playBtn" onclick="togglePlay()">▶ Play</button>
+                <button class="secondary" onclick="nextStep()">Next ⏭</button>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Code & Explanation Panel -->
+        <div class="code-panel">
+            <h3>Current Execution Step (<span id="stepNum">1</span> / <span id="totalSteps">4</span>)</h3>
+            <div class="step-explanation" id="stepExplanation">
+                Initializing array [2, 7, 11, 15] and target = 9. Hash Map initialized.
+            </div>
+            <h4>Active Code Highlight:</h4>
+            <div class="code-block" id="codeHighlight">seen = {}</div>
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('animationCanvas');
+        const ctx = canvas.getContext('2d');
+
+        let currentStep = 1;
+        const totalSteps = 4;
+        let isPlaying = false;
+        let timer = null;
+
+        const tutorialSteps = [
+            {
+                step: 1,
+                title: "Setup Array & Hash Map",
+                explanation: "Input array [2, 7, 11, 15], Target = 9. Hash map 'seen' is empty.",
+                code: "seen = {}\ntarget = 9\nnums = [2, 7, 11, 15]",
+                array: [2, 7, 11, 15],
+                activeIdx: -1,
+                hashmap: {}
+            },
+            {
+                step: 2,
+                title: "First Iteration (idx = 0, val = 2)",
+                explanation: "Complement needed = 9 - 2 = 7. Is 7 in 'seen'? No. Store {2: 0}.",
+                code: "complement = 9 - 2  # 7\nif 7 not in seen:\n    seen[2] = 0",
+                array: [2, 7, 11, 15],
+                activeIdx: 0,
+                hashmap: {2: 0}
+            },
+            {
+                step: 3,
+                title: "Second Iteration (idx = 1, val = 7)",
+                explanation: "Complement needed = 9 - 7 = 2. Is 2 in 'seen'? YES! Found at index 0.",
+                code: "complement = 9 - 7  # 2\nif 2 in seen:  # TRUE!\n    return [seen[2], 1]",
+                array: [2, 7, 11, 15],
+                activeIdx: 1,
+                hashmap: {2: 0}
+            },
+            {
+                step: 4,
+                title: "Return Result [0, 1]",
+                explanation: "Pair found in O(N) single pass! Return indices [0, 1].",
+                code: "return [0, 1]  # Success!",
+                array: [2, 7, 11, 15],
+                activeIdx: 1,
+                found: [0, 1],
+                hashmap: {2: 0}
+            }
+        ];
+
+        function renderFrame() {
+            const data = tutorialSteps[currentStep - 1];
+
+            // Clear canvas
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Draw Title
+            ctx.fillStyle = "#94a3b8";
+            ctx.font = "14px Segoe UI";
+            ctx.fillText(data.title, 20, 30);
+
+            // Draw Array Elements
+            const startX = 40;
+            const startY = 80;
+            const boxSize = 50;
+            const gap = 15;
+
+            data.array.forEach((val, idx) => {
+                const x = startX + idx * (boxSize + gap);
+                const y = startY;
+
+                // Box fill
+                if (data.found && data.found.includes(idx)) {
+                    ctx.fillStyle = "rgba(74, 222, 128, 0.3)";
+                    ctx.strokeStyle = "#4ade80";
+                } else if (idx === data.activeIdx) {
+                    ctx.fillStyle = "rgba(56, 189, 248, 0.3)";
+                    ctx.strokeStyle = "#38bdf8";
+                } else {
+                    ctx.fillStyle = "rgba(30, 41, 59, 0.8)";
+                    ctx.strokeStyle = "rgba(255, 255, 255, 0.2)";
+                }
+
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.roundRect(x, y, boxSize, boxSize, 8);
+                ctx.fill();
+                ctx.stroke();
+
+                // Value Text
+                ctx.fillStyle = "#ffffff";
+                ctx.font = "bold 18px Segoe UI";
+                ctx.textAlign = "center";
+                ctx.fillText(val, x + boxSize / 2, y + 32);
+
+                // Index Subtext
+                ctx.fillStyle = "#94a3b8";
+                ctx.font = "12px Segoe UI";
+                ctx.fillText(`[${idx}]`, x + boxSize / 2, y + 68);
+            });
+
+            // Draw Hash Map representation
+            ctx.textAlign = "left";
+            ctx.fillStyle = "#a855f7";
+            ctx.font = "bold 14px Segoe UI";
+            ctx.fillText("Hash Map (seen):", 40, 185);
+
+            ctx.fillStyle = "#e2e8f0";
+            ctx.font = "14px Consolas";
+            const mapStr = JSON.stringify(data.hashmap);
+            ctx.fillText(mapStr, 180, 185);
+
+            // Update UI Panel
+            document.getElementById('stepNum').innerText = currentStep;
+            document.getElementById('totalSteps').innerText = totalSteps;
+            document.getElementById('stepExplanation').innerText = data.explanation;
+            document.getElementById('codeHighlight').innerText = data.code;
+            document.getElementById('progressFill').style.width = `${(currentStep / totalSteps) * 100}%`;
+        }
+
+        function nextStep() {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                renderFrame();
+            } else {
+                pause();
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                renderFrame();
+            }
+        }
+
+        function togglePlay() {
+            if (isPlaying) {
+                pause();
+            } else {
+                play();
+            }
+        }
+
+        function play() {
+            isPlaying = true;
+            document.getElementById('playBtn').innerText = "⏸ Pause";
+            timer = setInterval(() => {
+                if (currentStep < totalSteps) {
+                    nextStep();
+                } else {
+                    currentStep = 1;
+                    renderFrame();
+                }
+            }, 2000);
+        }
+
+        function pause() {
+            isPlaying = false;
+            document.getElementById('playBtn').innerText = "▶ Play";
+            if (timer) clearInterval(timer);
+        }
+
+        // Initial Render
+        renderFrame();
+    </script>
+</body>
+</html>

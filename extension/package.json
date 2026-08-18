@@ -1,0 +1,43 @@
+{
+  "name": "ai-software-learning-assistant",
+  "displayName": "Grammarly for Code - Real-Time Code Optimizer & Action Observer",
+  "description": "Continuous real-time code optimization assistant (Grammarly for Code) that watches code typing, highlights O(N^2) bottlenecks with warning squiggles, provides 1-click Quick Fixes, and proactively recommends workflows & extensions.",
+  "version": "1.0.0",
+  "publisher": "harsh-ai",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Education",
+    "Formatters",
+    "Linters"
+  ],
+  "activationEvents": [
+    "onLanguage:python",
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ai-assistant-sidebar",
+          "title": "AI Code Optimizer & Assistant",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "ai-assistant-sidebar": [
+        {
+          "type": "webview",
+          "id": "aiLearningAssistantView",
+          "name": "Grammarly for Code Co-Pilot"
+        }
+      ]
+    }
+  }
+}
