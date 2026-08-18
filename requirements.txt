@@ -1,7 +1,0 @@
-sentence-transformers
-faiss-cpu
-numpy
-fastapi
-uvicorn
-pypdf
-pydantic
